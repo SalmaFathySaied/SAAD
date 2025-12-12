@@ -16,3 +16,4 @@ int sum(int a, int b)
     int result = a + b;  // Don't redeclare a and b
     return result;       // Return the sum
 }
+//ghayart feha
